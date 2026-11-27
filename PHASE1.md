@@ -31,5 +31,5 @@
 ## Repo
 
 - GitHub: `musengbob/news-image-20261126` (public).
-- Commit sha: (filled after push — see below).
-- Live verification: `gh api repos/musengbob/news-image-20261126 --jq .private` → `false`; homepage + topics verified live (see git log / verification below).
+- Commit sha: `b05c45775b790ab78d18a973c5915d2bb5c11eaf` (build commit; this PHASE1.md sha-fill is a follow-up commit on top).
+- Live verification: `gh api repos/musengbob/news-image-20261126 --jq .private` → `false`; homepage `https://make.fun/bounty/news-image-20261126` and topics `["front-page","make-fun","news","newspaper","pillow"]` verified live.
